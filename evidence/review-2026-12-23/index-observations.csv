@@ -1,0 +1,11 @@
+Wazuh event timestamp,Reporting role,Wazuh rule,Observation,Embedded firewall timestamp
+2026-12-15T13:16:39.860+0000,Ubuntu agent,554,File added,
+2026-12-15T13:16:45.868+0000,Ubuntu agent,550,File modified,
+2026-12-15T13:16:54.186+0000,Windows lab agent,554,File added,
+2026-12-15T13:17:00.200+0000,Windows lab agent,550,File modified,
+2026-12-15T13:20:31.611+0000,Ubuntu agent,5710,SSH authentication rejection,
+2026-12-15T13:26:43.369+0000,Manager,110100,Response marker,
+2026-12-15T13:26:45.370+0000,Manager,110101,Firewall block,2026-12-15T13:26:45.126786+00:00
+2026-12-15T13:26:47.370+0000,Manager,110101,Firewall block,2026-12-15T13:26:46.127163+00:00
+2026-12-15T13:26:55.374+0000,Manager,110101,Firewall block,2026-12-15T13:26:55.130067+00:00
+2026-12-15T13:26:57.370+0000,Manager,110101,Firewall block,2026-12-15T13:26:56.129568+00:00
