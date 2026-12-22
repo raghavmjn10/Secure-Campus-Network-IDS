@@ -72,3 +72,7 @@ Design, implement and evaluate a virtual campus network with least-privilege acc
 - Live host details, credentials, raw secrets and sensitive configuration exports are excluded from public documentation.
 - Implementation results will be added after reviewing the actual artefacts and test evidence.
 
+
+## Implemented design and evidence review
+
+The [campus design](docs/campus-design-summary.md) traces the Student path and lists the intended department policies. The [scenario evaluation](tests/scenario-evaluation.md) reports dated observations, the limits of the comparison, and outstanding live checks.
